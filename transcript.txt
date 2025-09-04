@@ -1,0 +1,73 @@
+University of Ottawa | 2024 Fall Term | ELG 5128 | Wireless Ad Hoc Networking | A-
+University of Ottawa | 2024 Fall Term | ELG 5255 | Applied Machine Learning | A
+University of Ottawa | 2024 Fall Term | ELG 5301 | Professional Skills and Responsibility | A-
+University of Ottawa | 2025 Winter Term | ELG 5902 | Industry Internship Project | A+
+University of Ottawa | 2025 Winter Term | ELG 6187 | Advanced Topics in Computer Systems | A
+University of Ottawa | 2025 Spring/Summer Term | ELG 7132 | Topics in Electronics I | B+
+University of Ottawa | 2025 Spring/Summer Term | GNG 5125 | Data Science Applications | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EC218 | MEASUREMENTS & INSTRUMENT | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA323 | MATHEMATICS V | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | NE466 | ENVIRONMENTAL SCIENCE & TECH. | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EC238 | Electronics I | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EE328 | ELECTRICAL POWER&MACHINES | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EE232 | ELECTRICAL CIRCUITS II | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC215 | Data Structure | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC212 | Applied Programming | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | LH231 | TECHNICAL REPORT WRITING | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EE231 | ELECTRICAL CIRCUITS I | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA224 | MATHEMATICS IV | B-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | NE465 | AESTHETIC EDU.&ART APPRECIATION | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC218 | DISCRETE MATHEMATICS | D+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA223 | MATHEMATICS III | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC216 | DIGITAL LOGIC DESIGN | D+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM111 | INDUSTRIAL RELATIONS | B-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM112 | MANUFACTURING TECHNOLOGY | C-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | ME151 | ENGINEERING DRAWING & PROJECTION | C+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA142 | ENGINEERING MECHANICS II | W
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA141 | ENGINEERING MECHANICS I | C
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | LH132 | ESP II | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | LH131 | ESP I | B
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA124 | MATHEMATICS II | C+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA123 | MATHEMATICS I | B-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA118 | CHEMISTRY | D
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA113 | PHYSICS I | D
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA114 | PHYSICS II | B-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC111 | INTRO.TO COMPUTER | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC112 | STRUCTURED PROGRAMMING | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM423 | Operations Research | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC535 | INTERNETWORK SECURITY | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC515 | INTRO.TO SOFTWARE ENG | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC529 | DISTRIBUTED & PARALLEL SYSTEMS | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC431 | COMPUTER NETWORKS | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC531 | ADVANCED NETWORKS | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC418 | Operating Systems | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM535 | INTERNATIONAL OPERATIONS MANAGEMENT | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC415 | DATA ACQUISITION SYSTEMS | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC501 | SENIOR PROJECT I | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM400CC | Practical Training | P
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC552 | Web Engineering | W
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | IM400CC | Practical Training | P
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC421 | MICROPROCESSORS SYSTEMS | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC518 | DATA SECURITY | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC414 | Database Systems | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EE418 | AUTOMATIC CONTROL SYSTEMS | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA326 | MATHEMATICS VI | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC410 | Systems Programming | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC331 | DATA & COMPUTER COMMUNICATIONS | B
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EC320 | COMMUNICATION THEORY | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | NE364 | Engineering Economy | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | EC339 | ELECTRONICS II | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC341 | DIGITAL ELECTRONICS | B+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC319 | ADVANCED PROGRAMMING | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC316 | Object-Oriented Programming | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC317 | DIGITAL SYSTEMS DESIGN | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC311 | Computer Architecture | A
+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | BA142 | ENGINEERING MECHANICS II | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC513 | Computing Systems | B
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC416 | COMPUTER GRAPHICS | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC503 | SENIOR PROJECT II | A+
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC511 | Introduction To Artificial Intelligence | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC536 | Cyber Security | A
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC552 | Web Engineering | A-
+Arab Academy for Science & Technology & Maritime Transport | Second Semester / 2023-2024 | CC419* | Numerical Methods | B
